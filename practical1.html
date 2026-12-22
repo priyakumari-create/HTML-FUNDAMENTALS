@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal profile webpage of Priya Kumari (ERP: RU-26-00135) built with semantic HTML5.">
+  <title>Personal Profile | Priya Kumari</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1e293b;
+      background-color: #f0fdfa;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+    header {
+      background: linear-gradient(135deg, #0f766e, #115e59);
+      color: #ffffff;
+      padding: 1.6rem 2rem;
+      border-radius: 12px;
+      margin-bottom: 1.25rem;
+    }
+    header h1 {
+      margin: 0 0 0.25rem;
+    }
+    header p {
+      margin: 0;
+      color: #ccfbf1;
+    }
+    nav {
+      background-color: #ffffff;
+      border: 1px solid #99f6e4;
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+    nav a {
+      color: #0f766e;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #be123c;
+      text-decoration: underline;
+    }
+    section {
+      background-color: #ffffff;
+      border: 1px solid #ccfbf1;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      color: #0f766e;
+      border-bottom: 2px solid #ccfbf1;
+      padding-bottom: 0.4rem;
+      margin-top: 0;
+    }
+    .profile-intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    figure {
+      margin: 0;
+      text-align: center;
+    }
+    figure img {
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 35% 18%;
+      border: 4px solid #0f766e;
+    }
+    figcaption {
+      font-size: 0.875rem;
+      color: #475569;
+      margin-top: 0.45rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+    }
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #115e59;
+    }
+    th, td {
+      border: 1px solid #99f6e4;
+      padding: 0.65rem 0.85rem;
+      text-align: left;
+    }
+    thead {
+      background-color: #0f766e;
+      color: #ffffff;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f0fdfa;
+    }
+    a {
+      color: #0f766e;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #475569;
+      padding: 1rem 0 0.5rem;
+      border-top: 1px solid #99f6e4;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Priya Kumari</h1>
+    <p>ERP: RU-26-00135 &bull; Aspiring Web Developer</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#interests">Interests</a></li>
+      <li><a href="#links">Useful Links</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Introduction Section -->
+    <section id="introduction">
+      <h2>Introduction</h2>
+      <div class="profile-intro">
+        <figure>
+          <img
+            src="images/profile.jpg"
+            alt="Portrait photograph of Priya Kumari"
+            width="180"
+            height="180"
+          >
+          <figcaption>Priya Kumari (RU-26-00135)</figcaption>
+        </figure>
+        <div>
+          <p>
+            Hello! I am <strong>Priya Kumari</strong> (ERP: <strong>RU-26-00135</strong>), an
+            enthusiastic learner exploring frontend web development and computer science fundamentals.
+          </p>
+          <p>
+            I enjoy designing clean, accessible, and user-friendly webpages using semantic HTML5,
+            modern CSS, and interactive JavaScript.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <p>Below is a summary of my educational qualifications:</p>
+      <table>
+        <caption>Academic Qualifications Overview</caption>
+        <thead>
+          <tr>
+            <th scope="col">Qualification</th>
+            <th scope="col">Institution / School</th>
+            <th scope="col">Year</th>
+            <th scope="col">Status / Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Undergraduate Program (Current)</td>
+            <td>Current Institution</td>
+            <td>Current</td>
+            <td>Pursuing</td>
+          </tr>
+          <tr>
+            <td>Higher Secondary (Class XII)</td>
+            <td>Your School Name</td>
+            <td>&mdash;</td>
+            <td>Completed</td>
+          </tr>
+          <tr>
+            <td>Secondary (Class X)</td>
+            <td>Your School Name</td>
+            <td>&mdash;</td>
+            <td>Completed</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests">
+      <h2>Interests &amp; Hobbies</h2>
+      <article>
+        <h3>Technical Interests</h3>
+        <ul>
+          <li>Semantic HTML5 &amp; Responsive Web Design</li>
+          <li>Creative UI Styling with CSS3</li>
+          <li>Interactive Web Apps with JavaScript</li>
+          <li>Version Control using Git &amp; GitHub</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Personal Hobbies</h3>
+        <ul>
+          <li>Sketching, digital art, and creative journaling</li>
+          <li>Listening to acoustic music</li>
+          <li>Reading books and exploring new design ideas</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Useful Links & Contact Section -->
+    <section id="links">
+      <h2>Useful Links &amp; Contact</h2>
+      <p>Helpful learning resources and how to reach me:</p>
+      <ul>
+        <li>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+            MDN Web Docs — HTML Guide
+          </a>
+        </li>
+        <li>
+          <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">
+            W3Schools — Web Tutorials
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </li>
+      </ul>
+      <address>
+        Email me at:
+        <a href="mailto:priya.kumari@example.com?subject=Hello%20Priya">
+          priya.kumari@example.com
+        </a>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Priya Kumari (ERP: RU-26-00135) | Personal Profile Webpage</p>
+  </footer>
+</body>
+</html>
